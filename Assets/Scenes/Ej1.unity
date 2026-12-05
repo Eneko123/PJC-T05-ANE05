@@ -1512,6 +1512,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51f757425cb5d544f89c8e90d0b20782, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ejercicoi7
+  lado: 2000
+  rafagaAlPulsar: 1
+  peticionesRafaga: 5
+  intervaloRafaga: 0.15
+  textoEstado: {fileID: 0}
 --- !u!114 &1099130169
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1524,6 +1529,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24ed21b4091ebbf41bd8ee669695a2f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ejercicio6
+  posiciones: 2000000
+  puntosPeligrosos: 32
+  semilla: 12345
+  umbralAutomatico: 1
+  umbralManual: 0.5
+  ejecucionesConCarrera: 10
+  textoEstado: {fileID: 0}
 --- !u!114 &1099130170
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1536,6 +1548,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51dd288c6a4b6ab499c595db221c5f29, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ejercicio5
+  posicionesPocas: 10000
+  posicionesMuchas: 2000000
+  puntosPeligrosos: 32
+  repeticiones: 5
+  semilla: 12345
+  textoEstado: {fileID: 0}
 --- !u!114 &1099130171
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1572,6 +1590,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76c09e1759c8fdf4db0689f580070c17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ejercicio2
+  elementos: 1000000
+  repeticiones: 1
+  tamanoLote: 10000
+  textoEstado: {fileID: 0}
 --- !u!1 &1232047806
 GameObject:
   m_ObjectHideFlags: 0
